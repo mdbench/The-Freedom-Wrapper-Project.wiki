@@ -1,7 +1,5 @@
 # Welcome to [The Freedom Wrapper Project (TFWP)](https://mdbench.github.io/The-Freedom-Wrapper-Project/) Wiki
 
-![TFWPBanner](https://raw.githubusercontent.com/mdbench/The-Freedom-Wrapper-Project/master/TFWPLogo.png)
-
 ### Why are we different?
 
 - Often, coding repositories for Android focus on tutorials that are guide-based and curriculum-focused. TFWP is not another guide repository. It is an end state. Sometimes beginners need good coding practices that can be used immediately to develop a product for a business or another idea. In essence, they need something that works but they don't need to become an expert coder.
